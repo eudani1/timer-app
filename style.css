@@ -1,0 +1,118 @@
+.study-timer {
+  font-family: Arial, sans-serif;
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  text-align: center;
+  background-color: #f9f9f9;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.timer {
+  padding: 20px;
+  border-radius: 5px;
+  background-color: #eee;
+  margin-bottom: 20px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.timer h1 {
+  font-size: 4rem;
+  margin: 0;
+  font-weight: bold;
+  color: #333;
+}
+
+
+.timer.alerta-vermelho {
+  background-color: #fff0f0; 
+}
+
+.timer.alerta-vermelho h1 {
+  color: #d9534f;
+  animation: pulsar 1s infinite alternate;
+}
+
+
+@keyframes pulsar {
+  from {
+    transform: scale(1);
+    opacity: 1;
+  }
+  to {
+    transform: scale(1.02);
+    opacity: 0.8;
+  }
+}
+
+
+.controles button {
+  font-size: 1rem;
+  padding: 10px 20px;
+  margin: 0 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.controles button:nth-of-type(1) {
+  background-color: #5cb85c; 
+  color: white;
+}
+.controles button:nth-of-type(1):hover {
+  background-color: #4cae4c;
+}
+
+.controles button:nth-of-type(2) {
+  background-color: #f0ad4e; 
+  color: white;
+}
+.controles button:nth-of-type(2):hover {
+  background-color: #ec971f;
+}
+
+
+.controles button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+
+.configuracao {
+  margin-top: 20px;
+}
+.configuracao label {
+  margin-right: 10px;
+}
+.configuracao input {
+  width: 60px;
+  padding: 5px;
+  font-size: 1rem;
+  text-align: center;
+}
+
+
+.estatisticas {
+  margin-top: 25px;
+  text-align: left;
+  border-top: 1px solid #eee;
+  padding-top: 15px;
+}
+.estatisticas h3 {
+  text-align: center;
+  margin-top: 0;
+}
+
+
+.mensagem-conclusao {
+  font-size: 1.1rem;
+  color: #31708f;
+  background-color: #d9edf7;
+  border: 1px solid #bce8f1;
+  padding: 15px;
+  border-radius: 5px;
+}
